@@ -11,7 +11,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:28.136Z",
+      "lastCheck": "2026-12-03T05:46:06.493Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -76,6 +76,7 @@
           "files": [
             "main.js",
             "preload.js",
+            "lib/**/*",
             "build/**/*",
             "package.json",
             "logo.png"
@@ -102,7 +103,7 @@
       },
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-11-15T07:11:12.000Z",
+      "lastCommitAt": "2026-12-03T02:02:13.000Z",
       "canboxWarnings": []
     },
     {
@@ -114,7 +115,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:31.828Z",
+      "lastCheck": "2026-12-03T05:46:10.331Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -168,6 +169,7 @@
           "files": [
             "main.js",
             "preload.js",
+            "lib/**/*",
             "scripts/**/*",
             "assets/**/*",
             "build/**/*",
@@ -196,7 +198,7 @@
       },
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-11-15T09:27:24.000Z",
+      "lastCommitAt": "2026-12-03T02:02:53.000Z",
       "canboxWarnings": [],
       "origin": "submission",
       "submission": {
@@ -215,7 +217,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:35.479Z",
+      "lastCheck": "2026-12-03T05:46:14.041Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -282,6 +284,7 @@
           "files": [
             "main.js",
             "preload.js",
+            "lib/**/*",
             "build/**/*",
             "public/**/*",
             "package.json"
@@ -308,7 +311,7 @@
       },
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-11-15T07:11:16.000Z",
+      "lastCommitAt": "2026-12-03T02:01:27.000Z",
       "canboxWarnings": []
     },
     {
@@ -320,7 +323,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:39.133Z",
+      "lastCheck": "2026-12-03T05:46:17.677Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -390,6 +393,7 @@
           "files": [
             "main.js",
             "preload.js",
+            "lib/**/*",
             "build/**/*",
             "package.json",
             "logo.png"
@@ -416,7 +420,7 @@
       },
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-11-15T07:11:14.000Z",
+      "lastCommitAt": "2026-12-03T02:02:09.000Z",
       "canboxWarnings": []
     },
     {
@@ -428,7 +432,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:42.701Z",
+      "lastCheck": "2026-12-03T05:46:21.393Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -521,7 +525,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:46.482Z",
+      "lastCheck": "2026-12-03T05:46:25.122Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -599,6 +603,7 @@
             "main.js",
             "preload.js",
             "lib/**/*",
+            "icons/**/*",
             "build/**/*",
             "public/**/*",
             "package.json"
@@ -625,7 +630,7 @@
       },
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-12-01T07:37:39.000Z",
+      "lastCommitAt": "2026-12-03T02:01:16.000Z",
       "canboxWarnings": [],
       "origin": "submission",
       "submission": {
@@ -644,7 +649,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-02T05:25:50.087Z",
+      "lastCheck": "2026-12-03T05:46:28.874Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -653,7 +658,7 @@
       "errorHistory": [],
       "stars": 0,
       "forks": 0,
-      "lastCommitAt": "2026-12-01T10:12:54.000Z",
+      "lastCommitAt": "2026-12-03T02:01:14.000Z",
       "origin": "submission",
       "submission": {
         "issue": 7,
@@ -679,7 +684,7 @@
         "displayName": "FileCommander",
         "id": "com.github.rexlevin.cb-filecommander",
         "private": true,
-        "version": "0.2.0",
+        "version": "0.2.1",
         "description": "FileCommander - 双栏多标签轻量文件管理器",
         "author": "rexlevin",
         "license": "Apache-2.0",
