@@ -1,13 +1,9 @@
 {
   "version": 1,
-  "lastRun": "2026-12-06T13:01:34.850Z",
+  "lastRun": "2026-12-06T21:40:07.397Z",
   "firstRun": "2026-07-26T13:52:26.999Z",
   "totalDiscovered": 1,
   "history": [
-    {
-      "timestamp": "2026-10-31T19:47:27.288Z",
-      "newCount": 0
-    },
     {
       "timestamp": "2026-10-31T23:11:31.583Z",
       "newCount": 0
@@ -402,6 +398,10 @@
     },
     {
       "timestamp": "2026-12-06T13:01:34.850Z",
+      "newCount": 0
+    },
+    {
+      "timestamp": "2026-12-06T21:40:07.397Z",
       "newCount": 0
     }
   ]
