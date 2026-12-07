@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "shardId": 1,
+  "apps": [
+    {
+      "id": "com.gitee.rexlevin.cb-airwar",
+      "githubRepoId": 52009766,
+      "platform": "gitee",
+      "repo": "https://gitee.com/rexlevin/cb-airwar",
+      "defaultBranch": "main",
+      "createdAt": "2026-12-07T06:18:49.000Z",
+      "discoveredAt": "2026-12-07T09:24:43.294Z",
+      "status": "active",
+      "score": 100,
+      "consecutiveFailures": 0,
+      "lastCheck": "2026-12-07T09:24:46.160Z",
+      "repoStatus": "active",
+      "repoStatusDetail": null,
+      "hasValidCanboxApp": true,
+      "hasValidPackageJson": true,
+      "canboxWarnings": [],
+      "errorHistory": [],
+      "stars": 0,
+      "forks": 0,
+      "lastCommitAt": "2026-12-07T08:54:30.000Z",
+      "origin": "submission",
+      "submission": {
+        "issue": 9,
+        "by": "rexlevin",
+        "at": "2026-12-07T09:24:43.294Z"
+      },
+      "lastRegisteredAt": "2026-12-07T09:24:43.294Z",
+      "_canboxApp": {
+        "version": 1,
+        "electron": {
+          "range": "42.5.1"
+        },
+        "type": "native",
+        "webApp": null,
+        "category": "game"
+      },
+      "_pkg": {
+        "name": "cb-airwar",
+        "displayName": "Air War",
+        "id": "com.gitee.rexlevin.cb-airwar",
+        "private": true,
+        "version": "0.0.1",
+        "description": "Air War（空战）- 竖版无尽射击小游戏",
+        "author": "rexlevin",
+        "license": "Apache-2.0",
+        "homepage": "https://gitee.com/rexlevin/cb-airwar",
+        "repository": {
+          "type": "git",
+          "url": "git+https://gitee.com/rexlevin/cb-airwar.git"
+        },
+        "bugs": {
+          "url": "https://gitee.com/rexlevin/cb-airwar/issues"
+        },
+        "main": "main.js",
+        "logo": "logo.png",
+        "keywords": [
+          "game",
+          "shooter",
+          "airwar",
+          "canvas"
+        ],
+        "scripts": {
+          "dev": "vite --port 5173",
+          "build": "vite build",
+          "preview": "vite preview",
+          "dist": "electron-builder --dir",
+          "release:gitee": "node scripts/release-gitee.mjs",
+          "start": "cross-env NODE_ENV=development electron -r /depot/cargo/canbox-core/injection.js . --app-id=cb-airwar --no-sandbox"
+        },
+        "dependencies": {
+          "vue": "^3.5.17",
+          "vue-i18n": "^11.2.8"
+        },
+        "devDependencies": {
+          "@vitejs/plugin-vue": "^6.0.0",
+          "bootstrap-icons": "^1.10.3",
+          "cross-env": "^7.0.3",
+          "electron": "42.5.1",
+          "electron-builder": "^26.0.12",
+          "vite": "^7.0.0"
+        },
+        "build": {
+          "appId": "com.gitee.rexlevin.cb-airwar",
+          "directories": {
+            "output": "dist"
+          },
+          "files": [
+            "main.js",
+            "preload.js",
+            "lib/**/*",
+            "build/**/*",
+            "package.json",
+            "logo.png",
+            "icons/**/*"
+          ],
+          "linux": {
+            "target": [
+              "dir"
+            ],
+            "icon": "icons/256.png"
+          },
+          "win": {
+            "target": [
+              "dir"
+            ],
+            "icon": "icons/256.png"
+          }
+        }
+      }
+    }
+  ]
+}

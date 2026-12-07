@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 3,
+  "shardId": 1,
+  "generatedAt": "2026-12-07T09:24:47.794Z",
+  "apps": [
+    {
+      "id": "com.gitee.rexlevin.cb-airwar",
+      "platform": "gitee",
+      "repo": "https://gitee.com/rexlevin/cb-airwar",
+      "name": "cb-airwar",
+      "displayName": "Air War",
+      "description": "Air War（空战）- 竖版无尽射击小游戏",
+      "description_en": "Air War（空战）- 竖版无尽射击小游戏",
+      "author": "rexlevin",
+      "category": "game",
+      "tags": [],
+      "logo": "https://gitee.com/rexlevin/cb-airwar/raw/main/logo.png",
+      "homepage": "https://gitee.com/rexlevin/cb-airwar",
+      "license": "Apache-2.0",
+      "type": "native",
+      "platforms": [],
+      "appVersion": "0.0.1",
+      "electronRange": "42.5.1",
+      "createdAt": "2026-12-07T06:18:49.000Z",
+      "lastCommitAt": "2026-12-07T08:54:30.000Z",
+      "stars": 0,
+      "forks": 0,
+      "status": "active",
+      "score": 100,
+      "riskLevel": "none",
+      "showDownload": true,
+      "issueUrl": "https://gitee.com/rexlevin/cb-airwar/issues",
+      "disabledReason": null
+    }
+  ]
+}
