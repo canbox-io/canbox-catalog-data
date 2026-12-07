@@ -11,7 +11,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:31:57.144Z",
+      "lastCheck": "2026-12-07T10:38:26.574Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -110,7 +110,7 @@
       },
       "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-03T12:21:22.000Z",
+      "lastCommitAt": "2026-12-07T02:53:51.000Z",
       "canboxWarnings": []
     },
     {
@@ -122,7 +122,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:00.863Z",
+      "lastCheck": "2026-12-07T10:38:30.322Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -210,9 +210,9 @@
         "homepage": null,
         "createdAt": "2026-07-03T02:28:37.000Z"
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-03T12:22:02.000Z",
+      "lastCommitAt": "2026-12-07T02:57:49.000Z",
       "canboxWarnings": [],
       "origin": "submission",
       "submission": {
@@ -231,7 +231,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:04.491Z",
+      "lastCheck": "2026-12-07T10:38:34.028Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -330,9 +330,9 @@
         "homepage": null,
         "createdAt": "2026-01-22T06:33:39.000Z"
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-03T12:21:28.000Z",
+      "lastCommitAt": "2026-12-07T02:52:28.000Z",
       "canboxWarnings": []
     },
     {
@@ -344,7 +344,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:08.076Z",
+      "lastCheck": "2026-12-07T10:38:37.770Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -446,9 +446,9 @@
         "homepage": "https://canbox-io.github.io/canbox-pages/",
         "createdAt": "2026-03-27T11:39:08.000Z"
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-03T12:21:37.000Z",
+      "lastCommitAt": "2026-12-07T02:53:53.000Z",
       "canboxWarnings": []
     },
     {
@@ -460,7 +460,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:11.652Z",
+      "lastCheck": "2026-12-07T10:38:41.484Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -477,6 +477,7 @@
       },
       "_pkg": {
         "name": "cb-translate",
+        "displayName": "LingYi",
         "id": "com.github.rexlevin.cb-translate",
         "private": true,
         "version": "0.0.2",
@@ -539,9 +540,9 @@
         "homepage": null,
         "createdAt": "2026-09-22T03:17:05.000Z"
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-10-16T08:31:52.000Z",
+      "lastCommitAt": "2026-12-07T08:21:13.000Z",
       "canboxWarnings": []
     },
     {
@@ -553,7 +554,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:15.299Z",
+      "lastCheck": "2026-12-07T10:38:45.348Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -665,7 +666,7 @@
       },
       "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-03T12:21:56.000Z",
+      "lastCommitAt": "2026-12-07T02:58:43.000Z",
       "canboxWarnings": [],
       "origin": "submission",
       "submission": {
@@ -684,7 +685,7 @@
       "status": "active",
       "score": 100,
       "consecutiveFailures": 0,
-      "lastCheck": "2026-12-07T01:32:18.873Z",
+      "lastCheck": "2026-12-07T10:38:49.001Z",
       "repoStatus": "active",
       "repoStatusDetail": null,
       "hasValidCanboxApp": true,
@@ -693,7 +694,7 @@
       "errorHistory": [],
       "stars": 1,
       "forks": 0,
-      "lastCommitAt": "2026-12-04T07:50:47.000Z",
+      "lastCommitAt": "2026-12-07T02:53:54.000Z",
       "origin": "submission",
       "submission": {
         "issue": 7,
