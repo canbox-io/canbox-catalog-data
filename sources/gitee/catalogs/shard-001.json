@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "shardId": 1,
-  "generatedAt": "2026-12-08T05:18:49.063Z",
+  "generatedAt": "2026-12-08T18:56:16.275Z",
   "apps": [
     {
       "id": "com.gitee.rexlevin.cb-airwar",
@@ -22,7 +22,7 @@
       "appVersion": "0.0.1",
       "electronRange": "42.5.1",
       "createdAt": "2026-12-07T06:18:49.000Z",
-      "lastCommitAt": "2026-12-07T08:54:30.000Z",
+      "lastCommitAt": "2026-12-08T13:46:10.000Z",
       "stars": 0,
       "forks": 0,
       "status": "active",
