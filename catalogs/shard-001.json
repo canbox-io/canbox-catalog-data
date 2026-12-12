@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "shardId": 1,
-  "generatedAt": "2026-12-11T11:13:42.698Z",
+  "generatedAt": "2026-12-12T04:39:56.701Z",
   "apps": [
     {
       "id": "com.github.rexlevin.cb-jsonbox",
