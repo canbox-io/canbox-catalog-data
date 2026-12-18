@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T16:27:12.657Z",
+  "generatedAt": "2026-12-18T20:44:25.556Z",
   "source": "gitee",
   "sourceName": "Gitee 社区 APP 目录",
   "totalApps": 1,
@@ -22,8 +22,8 @@
       "id": 1,
       "file": "catalogs/shard-001.json",
       "appCount": 1,
-      "maxScore": 68,
-      "minScore": 68
+      "maxScore": 100,
+      "minScore": 100
     }
   ]
 }

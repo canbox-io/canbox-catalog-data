@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "shardId": 1,
-  "generatedAt": "2026-12-18T16:27:12.656Z",
+  "generatedAt": "2026-12-18T20:44:25.555Z",
   "apps": [
     {
       "id": "com.gitee.rexlevin.cb-airwar",
@@ -26,8 +26,8 @@
       "stars": 1,
       "forks": 0,
       "status": "active",
-      "score": 68,
-      "riskLevel": "low",
+      "score": 100,
+      "riskLevel": "none",
       "showDownload": true,
       "issueUrl": "https://gitee.com/rexlevin/cb-airwar/issues",
       "disabledReason": null
