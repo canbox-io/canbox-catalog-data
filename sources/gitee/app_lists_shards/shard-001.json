@@ -11,15 +11,22 @@
       "createdAt": "2026-12-07T06:18:49.000Z",
       "discoveredAt": "2026-12-07T09:24:43.294Z",
       "status": "active",
-      "score": 100,
-      "consecutiveFailures": 0,
-      "lastCheck": "2026-12-18T08:38:15.824Z",
-      "repoStatus": "active",
-      "repoStatusDetail": null,
+      "score": 68,
+      "consecutiveFailures": 1,
+      "lastCheck": "2026-12-18T16:27:09.614Z",
+      "repoStatus": "private",
+      "repoStatusDetail": "Repository is private (403)",
       "hasValidCanboxApp": true,
       "hasValidPackageJson": true,
       "canboxWarnings": [],
-      "errorHistory": [],
+      "errorHistory": [
+        {
+          "timestamp": "2026-12-18T16:27:09.614Z",
+          "action": "verify",
+          "error": "Repository is private",
+          "statusCode": 403
+        }
+      ],
       "stars": 1,
       "forks": 0,
       "lastCommitAt": "2026-12-08T13:46:10.000Z",
