@@ -3,13 +3,13 @@
   "totalApps": 7,
   "totalShards": 1,
   "nextShardToVerify": 1,
-  "lastRefresh": "2026-12-22T13:04:30.108Z",
+  "lastRefresh": "2026-12-22T20:04:54.330Z",
   "shards": [
     {
       "id": 1,
       "file": "app_lists_shards/shard-001.json",
       "appCount": 7,
-      "lastChecked": "2026-12-22T13:04:30.108Z",
+      "lastChecked": "2026-12-22T20:04:54.330Z",
       "nextCheck": null
     }
   ]
