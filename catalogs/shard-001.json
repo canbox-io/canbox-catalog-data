@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "shardId": 1,
-  "generatedAt": "2026-12-22T04:38:01.604Z",
+  "generatedAt": "2026-12-22T13:04:47.999Z",
   "apps": [
     {
       "id": "com.github.rexlevin.cb-jsonbox",
@@ -164,10 +164,10 @@
       "license": "Apache-2.0",
       "type": "native",
       "platforms": [],
-      "appVersion": "0.1.4",
+      "appVersion": "0.1.5",
       "electronRange": "42.5.1",
       "createdAt": "2026-09-26T15:34:04.000Z",
-      "lastCommitAt": "2026-12-22T01:57:20.000Z",
+      "lastCommitAt": "2026-12-22T07:12:50.000Z",
       "stars": 1,
       "forks": 0,
       "status": "active",
